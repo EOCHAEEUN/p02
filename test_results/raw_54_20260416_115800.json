@@ -1,0 +1,55 @@
+{
+  "summary": [
+    {
+      "label": "주제 제시",
+      "content": "왕족처럼 보이는 비주얼을 갖춘 여성 K팝 아이돌들을 소개하고 있습니다."
+    },
+    {
+      "label": "필요한 분위기",
+      "content": "왕족 같은 분위기를 연출하기 위해서는 단순히 비주얼을 넘어선 세련되고 우아한 분위기가 필요합니다."
+    },
+    {
+      "label": "주요 예시 언급",
+      "content": "i-dle의 유키가 언급되며, 그녀에게서 설명하기 어려운 아우라가 느껴진다고 소개하고 있습니다."
+    },
+    {
+      "label": "정보 출처",
+      "content": "이 내용은 Soompi라는 매체를 통해 처음 게재된 기사입니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Topic Introduction",
+      "content": "The article introduces female K-Pop idols with regal looks that make them seem like royalty."
+    },
+    {
+      "label": "Required Vibe",
+      "content": "Achieving a royal look requires not just visuals, but a clean, classy, and sophisticated aura."
+    },
+    {
+      "label": "Specific Example",
+      "content": "The post mentions i-dle's Yuqi, noting that she radiates an indescribable aura."
+    },
+    {
+      "label": "Source Information",
+      "content": "This content was first published on the platform Soompi."
+    }
+  ],
+  "artist_tags": [
+    "i-dle",
+    "유키"
+  ],
+  "keywords": [
+    "K팝",
+    "비주얼",
+    "왕족 컨셉",
+    "아이돌",
+    "소옴피"
+  ],
+  "sub_category": "기타",
+  "sentiment": "긍정",
+  "sentiment_score": null,
+  "importance": 2,
+  "importance_reason": "[IP1+사건0+파급0+기본1=2] 특정 아이돌의 외모를 주제로 한 단순 정보성 기사입니다.",
+  "tts_text": "왕족처럼 느껴지는 비주얼을 가진 여성 K팝 아이돌들을 소개하는 내용입니다. 단순히 예쁜 외모를 넘어, 세련되고 우아한 분위기가 중요하다고 언급하고 있습니다. 특히 i-dle의 유키가 언급되며, 그녀가 설명하기 어려운 아우라를 풍긴다고 소개하고 있습니다. 이 내용은 소옴피라는 매체를 통해 처음 게재된 기사입니다."
+}

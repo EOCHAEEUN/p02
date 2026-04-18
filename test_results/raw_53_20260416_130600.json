@@ -1,0 +1,54 @@
+{
+  "summary": [
+    {
+      "label": "선물 공개",
+      "content": "American Idol 시즌 24의 상위 11명 중 하나인 Hannah Harper가 Carrie Underwood로부터 받은 개인 선물을 소셜 미디어에 공유했습니다."
+    },
+    {
+      "label": "특별한 메시지",
+      "content": "Underwood는 Tiffany & Co.의 장신구와 함께 수작업으로 쓴 특별한 메모를 포함하여 Harper에게 선물을 보냈습니다."
+    },
+    {
+      "label": "감사의 표현",
+      "content": "Harper는 Underwood의 진심 어린 인사와 장신구보다 더 소중한 메모에 감동했다고 밝혔습니다."
+    },
+    {
+      "label": "공감과 격려",
+      "content": "Underwood는 Harper의 특별함을 칭찬하며, 그녀가 경쟁에서 멀리 나아간 것에 축하했습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Gift reveal",
+      "content": "Hannah Harper, a contestant in American Idol season 24's top 11, shared on social media that she received a personal gift from Carrie Underwood."
+    },
+    {
+      "label": "Special note",
+      "content": "Underwood sent Harper Tiffany & Co. jewelry along with a handwritten note, which Harper found particularly special."
+    },
+    {
+      "label": "Expression of gratitude",
+      "content": "Harper expressed being moved by the heartfelt message and the gesture more than the gift itself."
+    },
+    {
+      "label": "Encouragement and empathy",
+      "content": "Underwood praised Harper's uniqueness in her letter, congratulating her on her progress in the competition."
+    }
+  ],
+  "artist_tags": [
+    "Carrie Underwood"
+  ],
+  "keywords": [
+    "American Idol",
+    "선물",
+    "수작업 메모",
+    "Hannah Harper",
+    "티파니 장신구"
+  ],
+  "sub_category": "콘서트/투어",
+  "sentiment": "긍정적",
+  "sentiment_score": null,
+  "importance": 4,
+  "importance_reason": "[IP1+사건2+파급0+기본1=4] Carrie Underwood의 인지도와 American Idol과의 연관성이 긍정적인 미디어 관심을 끌고 있습니다.",
+  "tts_text": "American Idol 시즌 24의 상위 11명 중 하나인 Hannah Harper가 Carrie Underwood로부터 받은 개인 선물과 수작업 메모를 공유했습니다. Harper는 Underwood의 진심 어린 인사와 장신구보다 더 소중한 메모에 감동했다고 합니다."
+}

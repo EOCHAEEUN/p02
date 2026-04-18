@@ -1,0 +1,52 @@
+{
+  "summary": [
+    {
+      "label": "苹果寻求三星数据",
+      "content": "苹果向韩国三星公司申请内部数据，作为其与美国司法部的反垄断案的一部分。"
+    },
+    {
+      "label": "案件背景",
+      "content": "2024年，美国司法部和一些州对苹果提起诉讼，指控其通过App Store规则、开发者限制以及控制iPhone关键功能来限制智能手机及相关产品和服务的竞争。"
+    },
+    {
+      "label": "数据请求",
+      "content": "苹果提交了新的文件，要求法院发出正式的证据索取函，以从三星电子韩国分公司获取内部业务报告、市场分析和智能手机、智能手表及应用商店业务的数据。"
+    },
+    {
+      "label": "法律依据",
+      "content": "苹果依赖海牙公约来收集外国实体在民事或商业事项中的证据。"
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Apple Seeks Samsung Data in Ongoing Antitrust Case",
+      "content": "Apple is seeking internal data from Samsung in South Korea as part of its ongoing antitrust case with the U.S. government."
+    },
+    {
+      "label": "Case Background",
+      "content": "In 2024, the U.S. Department of Justice and several states sued Apple for allegedly using App Store rules, developer restrictions, and control over key iPhone features to limit competition in smartphones and related products and services."
+    },
+    {
+      "label": "Data Request",
+      "content": "Apple has filed a new document requesting the court to issue a formal letter of request so it can seek internal business reports, market analyses, and data regarding Samsung’s smartphone, smartwatch, and app store businesses from Samsung Electronics in South Korea."
+    },
+    {
+      "label": "Legal Basis",
+      "content": "Apple is relying on the Hague Convention to gather evidence from foreign entities in civil or commercial matters."
+    }
+  ],
+  "artist_tags": [],
+  "keywords": [
+    "苹果",
+    "三星",
+    "反垄断案",
+    "海牙公约",
+    "内部数据"
+  ],
+  "sub_category": "法律/诉讼",
+  "sentiment": "中立",
+  "sentiment_score": null,
+  "importance": 5,
+  "importance_reason": "[IP1+事件2+影响1+基本1=5] 这是一起重要的反垄断案件，涉及苹果和三星之间的数据请求，但具体细节尚未明确。",
+  "tts_text": "苹果正在向韩国三星公司申请内部数据，作为其与美国司法部的反垄断案的一部分。背景是2024年，美国司法部和一些州对苹果提起诉讼，指控其通过App Store规则、开发者限制以及控制iPhone关键功能来限制智能手机及相关产品和服务的竞争。苹果提交了新的文件，要求法院发出正式的证据索取函，以从三星电子韩国分公司获取内部业务报告、市场分析和智能手机、智能手表及应用商店业务的数据。苹果依赖海牙公约来收集外国实体在民事或商业事项中的证据。"
+}

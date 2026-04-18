@@ -1,0 +1,48 @@
+{
+  "summary": [
+    {
+      "label": "低心率燃脂",
+      "content": "一项研究发现，将心率保持在较低水平可能比高强度锻炼更能燃烧脂肪和提升心脏健康."
+    },
+    {
+      "label": "研究发现",
+      "content": "一项研究指出，将心率维持在一个较低的水平有助于更好地燃烧脂肪并提高心脏健康，这与高强度锻炼的效果不同."
+    },
+    {
+      "label": "具体数值未提及",
+      "content": "文章中并未提到具体的低心率值或其他详细数据."
+    },
+    {
+      "label": "生活方式建议",
+      "content": "该发现可能为寻求改善心脏健康的读者提供新的锻炼方式选择."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Low Heart Rate for Fat Burning and Better Heart Health",
+      "content": "A study suggests that maintaining a lower heart rate may be more effective than high-intensity exercise for burning fat and improving heart health."
+    },
+    {
+      "label": "No Specific Numbers Mentioned",
+      "content": "The article does not provide specific numbers or details about the exact heart rate value."
+    },
+    {
+      "label": "Lifestyle Implication",
+      "content": "This finding could offer a new approach to those looking to improve their heart health through exercise."
+    }
+  ],
+  "artist_tags": [],
+  "keywords": [
+    "心率",
+    "燃脂",
+    "心脏健康",
+    "低强度锻炼",
+    "研究"
+  ],
+  "sub_category": "健康",
+  "sentiment": "中立",
+  "sentiment_score": null,
+  "importance": 4,
+  "importance_reason": "[IP1+事件2+影响1+基本1=4] 提供了一种新的锻炼方式，但具体细节较少。",
+  "tts_text": "一项研究发现，将心率保持在较低水平可能比高强度锻炼更能燃烧脂肪和提升心脏健康。文章中并未提到具体的低心率值或其他详细数据，但这为寻求改善心脏健康的读者提供了一个新的锻炼选择。"
+}

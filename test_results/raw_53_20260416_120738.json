@@ -1,0 +1,56 @@
+{
+  "summary": [
+    {
+      "label": "선물 전달",
+      "content": "Carrie Underwood가 American Idol 콘테스트 참가자들에게 개인 선물을 주었습니다."
+    },
+    {
+      "label": "특이한 선물",
+      "content": "Tiffany & Co. 장신구와 함께 손글씨 노트를 포함했습니다."
+    },
+    {
+      "label": "감정적 의미",
+      "content": "선물과 함께 받은 노트가 참가자들에게 가장 큰 감동을 줬습니다."
+    },
+    {
+      "label": "참가자 반응",
+      "content": "Hannah Harper와 Keyla Richardson이 Underwood의 배려에 감사했습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Gifts given",
+      "content": "Carrie Underwood gave personal gifts to American Idol contestants."
+    },
+    {
+      "label": "Special items",
+      "content": "The gifts included Tiffany & Co. jewelry and handwritten notes."
+    },
+    {
+      "label": "Emotional impact",
+      "content": "The notes had the most emotional impact on the recipients."
+    },
+    {
+      "label": "Contestants' reactions",
+      "content": "Hannah Harper and Keyla Richardson expressed gratitude for Underwood's kindness."
+    }
+  ],
+  "artist_tags": [
+    "Carrie Underwood",
+    "Hannah Harper",
+    "Keyla Richardson"
+  ],
+  "keywords": [
+    "American Idol",
+    "Tiffany & Co.",
+    "handwritten notes",
+    "personal gifts",
+    "kindness"
+  ],
+  "sub_category": "콘텐츠/문화",
+  "sentiment": "중립",
+  "sentiment_score": null,
+  "importance": 4,
+  "importance_reason": "[IP1+사건2+파급1+기본1=4] 인플루언서의 개인 선물이 주목받지만, 큰 영향력은 없습니다.",
+  "tts_text": "Carrie Underwood가 American Idol 참가자들에게 개인 선물을 전했습니다. Tiffany & Co. 장신구와 함께 손글씨 노트를 포함했는데요. 특히 노트가 참가자들에게 가장 큰 감동을 주었습니다. Hannah Harper와 Keyla Richardson은 Underwood의 배려에 감사한다고 말했습니다."
+}

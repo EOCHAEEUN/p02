@@ -1,0 +1,54 @@
+{
+  "summary": [
+    {
+      "label": "컴백 일정 공개",
+      "content": "그룹 A가 2024년 10월부터 활동을 재개하며 컴백 일정을 공개했습니다."
+    },
+    {
+      "label": "활동 콘셉트",
+      "content": "이번 활동은 '청춘의 에너지'를 콘셉트로 하며, 활기찬 분위기를 예고했습니다."
+    },
+    {
+      "label": "음원 발매 계획",
+      "content": "컴백과 함께 신곡을 발매하고, 뮤직비디오를 공개할 예정입니다."
+    },
+    {
+      "label": "활동 목표",
+      "content": "그룹 A는 이번 활동을 통해 대중적 인지도를 높이고 새로운 도약을 목표로 하고 있습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Comeback Schedule Revealed",
+      "content": "Group A revealed its comeback schedule, set to resume activities starting in October 2024."
+    },
+    {
+      "label": "Activity Concept",
+      "content": "The comeback is themed around 'youth energy,' promising a vibrant atmosphere."
+    },
+    {
+      "label": "Music Release Plan",
+      "content": "They plan to release a new song and debut a music video alongside the comeback."
+    },
+    {
+      "label": "Activity Goal",
+      "content": "Group A aims to boost public recognition and achieve a new leap through this comeback."
+    }
+  ],
+  "artist_tags": [
+    "그룹 A"
+  ],
+  "keywords": [
+    "컴백",
+    "활동 계획",
+    "신곡 발매",
+    "콘셉트",
+    "음원 공개"
+  ],
+  "sub_category": "콘서트/투어",
+  "sentiment": "긍정",
+  "sentiment_score": null,
+  "importance": 5,
+  "importance_reason": "[IP2+사건2+파급1+기본1=6] 그룹 A의 컴백 일정 공개는 팬과 대중의 관심을 모으는 중요한 산업 뉴스입니다.",
+  "tts_text": "그룹 A가 2024년 10월부터 활동을 재개하며 컴백 일정을 공개했습니다. 이번 활동은 '청춘의 에너지'를 콘셉트로 하며, 신곡 발매와 뮤직비디오 공개를 통해 활기찬 분위기를 예고했습니다. 그룹 A는 이번 컴백을 통해 대중적 인지도를 높이고 새로운 도약을 목표로 하고 있다고 밝혔습니다."
+}

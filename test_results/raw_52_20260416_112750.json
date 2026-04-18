@@ -1,0 +1,36 @@
+{
+  "summary": [
+    {
+      "label": "소송 배경",
+      "content": "미국 법무부와 여러 주가 애플을 상대로 앱스토어 규칙 등을 이용한 독점 행위를 주장하며 소송을 제기했습니다."
+    },
+    {
+      "label": "소송 단계",
+      "content": "소송은 현재 양측이 증거를 교환하는 디스커버리 단계에 접어들었습니다."
+    },
+    {
+      "label": "데이터 요청 근거",
+      "content": "애플은 삼성의 미국 자회사가 한국 본사가 보유한 기록은 제공할 수 없다고 거부하자 법원에 요청을 제기했습니다."
+    },
+    {
+      "label": "요청 범위",
+      "content": "애플은 삼성의 스마트폰, 스마트워치, 앱스토어 관련 내부 사업 보고서와 시장 분석 자료를 요청하고 있습니다."
+    },
+    {
+      "label": "법적 근거",
+      "content": "애플의 요청은 해외에서 민사 또는 상업 문제의 증거를 확보하는 데 사용되는 국제 협약에 근거하고 있습니다."
+    }
+  ],
+  "summary_points": [
+    "Apple은 미국에서 진행 중인 소송에서 경쟁사 삼성의 자료를 확보하기 위해 국제 법적 절차를 밟고 있습니다.",
+    "이번 소송은 애플이 시장 지배력을 남용했다는 혐의와 관련되어 있습니다."
+  ],
+  "summary_points_english": [
+    "Apple is using international legal procedures to obtain data from its competitor, Samsung, in an ongoing lawsuit in the US.",
+    "The lawsuit relates to allegations of market dominance abuse by Apple."
+  ],
+  "summary_points_korean": [
+    "애플은 미국에서 진행 중인 소송에서 경쟁사 삼성의 자료를 확보하기 위해 국제 법적 절차를 밟고 있습니다.",
+    "이번 소송은 애플이 시장 지배력을 남용했다는 혐의와 관련되어 있습니다."
+  ]
+}

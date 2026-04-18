@@ -1,0 +1,52 @@
+{
+  "summary": [
+    {
+      "label": "Netflix의 변화",
+      "content": "Netflix는 DVD를 우편으로 보내는 아이디어에서 대중에게 도달하는 거대한 스트리밍 플랫폼으로 진화했습니다."
+    },
+    {
+      "label": "수익성",
+      "content": "2025년까지 Netflix의 매출은 450억 달러에 이르렀으며, 전 세계 유료 구독자는 약 3250만 명입니다."
+    },
+    {
+      "label": "시청 습관 혁신",
+      "content": "Netflix는 시즌을 한 번에 볼 수 있는 '바이트 시청'을 선도하며, TV와 영화 시청 방식을 변형했습니다."
+    },
+    {
+      "label": "원작 콘텐츠",
+      "content": "Netflix는 2013년 첫 원작 드라마 'House of Cards'를 발표하며, 다양한 인기 있는 원작을 제작했습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Evolution of Netflix",
+      "content": "Netflix evolved from an idea of mailing DVDs to itself into a major streaming platform reaching the masses."
+    },
+    {
+      "label": "Revenue Growth",
+      "content": "By 2025, Netflix's revenue reached $45 billion with approximately 325 million global paid subscribers."
+    },
+    {
+      "label": "Innovation in Viewing Habits",
+      "content": "Netflix pioneered 'binge watching' and revolutionized how people watch TV shows and movies."
+    },
+    {
+      "label": "Original Content",
+      "content": "With the release of its first original series 'House of Cards' in 2013, Netflix began producing a variety of popular original content."
+    }
+  ],
+  "artist_tags": [],
+  "keywords": [
+    "Netflix",
+    "스트리밍 서비스",
+    "DVD 우편 배송",
+    "바이트 시청",
+    "원작 콘텐츠"
+  ],
+  "sub_category": "기타",
+  "sentiment": "긍정적",
+  "sentiment_score": null,
+  "importance": 6,
+  "importance_reason": "[IP2+사건3+파급2+기본1=8] Netflix의 변화는 엔터테인먼트 산업에 큰 영향을 미쳤습니다.",
+  "tts_text": "Netflix는 DVD를 우편으로 보내는 아이디어에서 대중에게 도달하는 거대한 스트리밍 플랫폼으로 진화했습니다. 2025년까지 매출은 450억 달러에 이르렀고, 전 세계 유료 구독자는 약 3250만 명입니다. Netflix는 시즌을 한 번에 볼 수 있는 '바이트 시청'을 선도하며, TV와 영화 시청 방식을 변형했습니다. 또한 2013년 첫 원작 드라마 'House of Cards'를 발표하며 다양한 인기 있는 원작을 제작했습니다."
+}

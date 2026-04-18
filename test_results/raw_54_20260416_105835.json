@@ -1,0 +1,55 @@
+{
+  "summary": [
+    {
+      "label": "전반적 평가",
+      "content": "이들 아이돌은 우아함과 품격이 느껴지는 비주얼을 자랑한다고 합니다."
+    },
+    {
+      "label": "룩의 특징",
+      "content": "단순한 비주얼을 넘어 세련되고 고상한 분위기를 연출하는 것이 중요합니다."
+    },
+    {
+      "label": "아이돌의 분위기",
+      "content": "이들 아이돌은 움직임에서부터 우아함과 품격이 느껴진다고 합니다."
+    },
+    {
+      "label": "특정 언급",
+      "content": "i-dle 멤버 Yuqi에게서 설명하기 어려운 아우라가 느껴진다고 언급되었습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Overall assessment",
+      "content": "The idols are noted for possessing visuals that exude elegance and sophistication."
+    },
+    {
+      "label": "Look characteristics",
+      "content": "It is emphasized that achieving a clean, classy, and sophisticated vibe is crucial."
+    },
+    {
+      "label": "Idols' aura",
+      "content": "The idols are described as radiating elegance and class even in their movements."
+    },
+    {
+      "label": "Specific mention",
+      "content": "The article specifically mentions that i-dle member Yuqi has an indescribable aura."
+    }
+  ],
+  "artist_tags": [
+    "i-dle",
+    "Yuqi"
+  ],
+  "keywords": [
+    "K-Pop",
+    "비주얼",
+    "우아함",
+    "아이돌",
+    "패션"
+  ],
+  "sub_category": "기타",
+  "sentiment": "긍정",
+  "sentiment_score": null,
+  "importance": 3,
+  "importance_reason": "[IP0+사건1+파급0+기본1=2] 특정 아이돌의 비주얼을 칭찬하는 해외 매체의 기사입니다.",
+  "tts_text": "해외 매체에서 우아함과 품격이 느껴지는 K팝 아이돌들의 비주얼을 소개했습니다. 단순히 예쁘다는 것을 넘어, 세련되고 고상한 분위기를 연출하는 것이 중요하다고 강조했는데요. 특히 i-dle 멤버 Yuqi에게서 설명하기 어려운 아우라가 느껴진다고 언급되며 주목받았습니다."
+}

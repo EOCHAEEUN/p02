@@ -1,0 +1,54 @@
+{
+  "summary": [
+    {
+      "label": "콘서트 취소 검토",
+      "content": "프랑스 내무장관 Laurent Nuñez은 Kanye West의 과거 반유대주의 발언과 나치 지지 성명에 대한 대응으로, 6월 마르세유에서 예정된 콘서트를 중단하기 위해 방법을 연구하고 있습니다."
+    },
+    {
+      "label": "미디어 보도",
+      "content": "프랑스 일간지 Libération이 이러한 조치를 최초로 보도하였으며, 다른 프랑스 매체들도 이 보도를 확인하고 있습니다."
+    },
+    {
+      "label": "미국 입국 금지",
+      "content": "프랑스의 이러한 움직임은 한 주 전에 영국 정부가 West를 반유대주의적인 헤이트 스피치로 인해 국내 입국을 금지하면서, 런던의 Wireless Festival에서의 공연 계획을 취소시켰다는 사실과 관련이 있습니다."
+    },
+    {
+      "label": "마르세유 시장 반대",
+      "content": "마르세유 시장 Benoît Payan은 이미 소셜 미디어를 통해 West의 공연에 대한 반대 의견을 밝히고 있습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Concert Cancellation Review",
+      "content": "French Interior Minister Laurent Nuñez is studying ways to ban a scheduled Kanye West concert in Marseille in June due to the artist's past antisemitic outbursts and pro-Nazi declarations."
+    },
+    {
+      "label": "Media Reports",
+      "content": "The French daily Libération first reported these measures, with other French outlets confirming the report."
+    },
+    {
+      "label": "UK Entry Ban",
+      "content": "This move follows a decision by the UK government to ban West from entering the country due to antisemitic hate speech, effectively cancelling his plans to headline London’s Wireless Festival in July."
+    },
+    {
+      "label": "Marseille Mayor's Opposition",
+      "content": "The mayor of Marseille, Benoît Payan, has already expressed opposition to West's performance on social media."
+    }
+  ],
+  "artist_tags": [
+    "Kanye West"
+  ],
+  "keywords": [
+    "마르세유 콘서트",
+    "반유대주의 발언",
+    "내무장관 조치",
+    "프랑스 정책",
+    "공연 취소"
+  ],
+  "sub_category": "기타",
+  "sentiment": "부정적",
+  "sentiment_score": null,
+  "importance": 6,
+  "importance_reason": "[IP2+사건3+파급1+기본1=7] Kanye West의 공연 취소 가능성이 크지만, 정량적 성과는 기사에 포함되어 있지 않습니다.",
+  "tts_text": "프랑스 내무장관 Laurent Nuñez은 Kanye West의 과거 반유대주의 발언과 나치 지지 성명을 이유로 마르세유에서 예정된 콘서트를 중단하기 위해 방법을 연구하고 있습니다. 프랑스 일간지 Libération이 최초로 보도한 바에 따르면, 다른 프랑스 매체들도 이를 확인했습니다. 한 주 전 영국 정부가 West의 반유대주의적 헤이트 스피치로 인해 국내 입국을 금지한 것과 관련이 있습니다."
+}

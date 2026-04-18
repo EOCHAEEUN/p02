@@ -1,0 +1,54 @@
+{
+  "summary": [
+    {
+      "label": "왕실적인 외모",
+      "content": "이들 아이돌은 왕실적인 외모를 가지고 있어, 그들을 왕실의 일원으로 오해할 만큼입니다."
+    },
+    {
+      "label": "완벽한 미학",
+      "content": "왕실적인 모습은 단순히 시각적인 것뿐만 아니라, 깔끔하고 세련된 외모와 함께 내면의 우아함이 필요합니다."
+    },
+    {
+      "label": "i-dle 유기",
+      "content": "i-dle의 유기는 설명할 수 없는 매력을 발산하여, 이들 중 하나로 꼽힙니다."
+    },
+    {
+      "label": "우아함과 세련미",
+      "content": "이 아이돌들은 우아하게 움직이며, 완벽한 미학을 지니고 있습니다."
+    }
+  ],
+  "summary_en": [
+    {
+      "label": "Regal appearance",
+      "content": "These K-Pop idols possess a regal look that could easily be mistaken for royalty."
+    },
+    {
+      "label": "Perfect aesthetics",
+      "content": "Achieving such an aura requires more than visuals; it demands elegance and sophistication."
+    },
+    {
+      "label": "i-dle Yuqi",
+      "content": "i-dle's Yuqi is highlighted for her indescribable charm that adds to the regal appeal."
+    },
+    {
+      "label": "Elegance and refinement",
+      "content": "These idols move with grace, embodying perfect aesthetics."
+    }
+  ],
+  "artist_tags": [
+    "i-dle",
+    "유기"
+  ],
+  "keywords": [
+    "왕실적인 외모",
+    "미학",
+    "우아함",
+    "K-Pop 아이돌"
+  ],
+  "sub_category": "기타",
+  "sentiment": "중립",
+  "sentiment_score": null,
+  "importance": 3,
+  "importance_reason": "[IP1+사건1+파급0+기본1=3] 왕실적인 미학을 가진 아이돌에 대한 소개지만, 구체적인 영향력은 제한적입니다.",
+  "tts_text": "오늘 소개하는 것은 왕실적인 외모를 지닌 여성 K-Pop 아이돌들입니다. 단순한 시각을 넘어 우아함과 세련미가 필요하지만, 이들은 그 모든 요소를 완벽하게 구현했습니다. 특히 i-dle의 유기는 설명할 수 없는 매력을 발산합니다."
+}
